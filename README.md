@@ -6,9 +6,12 @@
 - 📖👨🏻‍💻 Continuously learning about Data Engineering, Data Science, Data Analysis, Big Data and Machine Learning.
 
 - 💡🏆 Solving problems and challenges on Kaggle.
+  
+- 🎮 Founder of Binary Horizon LLC, an independent game development studio.
+  
 - [Portfolio: https://enriqmancomp.github.io/](https://enriqmancomp.github.io/)
 
-- 🎮 Founder of Binary Horizon LLC, an independent game development studio.
+
 
 **<h3>Contact with me</h3>**
 
