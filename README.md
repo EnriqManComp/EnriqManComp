@@ -8,6 +8,8 @@
 - 💡🏆 Solving problems and challenges on Kaggle.
 - [Portfolio: https://enriqmancomp.github.io/](https://enriqmancomp.github.io/)
 
+- 🎮 Founder of Binary Horizon LLC, an independent game development studio.
+
 **<h3>Contact with me</h3>**
 
 [![github](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/enrique-companioni/)
