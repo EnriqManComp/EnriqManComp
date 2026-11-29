@@ -1,15 +1,11 @@
 <h1 align="center">Hi 👋, I'm Enrique Companioni</h1>
 
 **<h2>About me</h2>**
-- 🎓 M.Sc. in Computer Science.
-
-- 📖👨🏻‍💻 Continuously learning about Data Engineering, Data Science, Data Analysis, Big Data and Machine Learning.
-
-- 💡🏆 Solving problems and challenges on Kaggle.
+- 🎓🎓 M.Sc. in Computer Science.
+-  🎓  Telecommunications engineer.
+- 📖👨🏻‍💻 Continuously learning about Data Engineering, Cloud technologies, and Machine Learning. 
   
-- 🎮 Founder of Binary Horizon LLC, an independent game development studio.
-  
-- [Portfolio: https://enriqmancomp.github.io/](https://enriqmancomp.github.io/)
+<!-- - [Portfolio: https://enriqmancomp.github.io/](https://enriqmancomp.github.io/) -->
 
 
 
@@ -22,7 +18,7 @@
 </a>
 
 <hr />
-
+<!-- 
 **<h2>Projects</h2>**
 <table>
   <thead>
@@ -113,8 +109,9 @@
 		  <img src="https://img.shields.io/badge/GitHub-gray.svg" alt="GitHub Repo - Image enhancement and noise removal"/>
 		  </a>
 		</td>											
-	  </tr>  
-	  <!-- Monet Style Transfer using PyTorch -->
+	  </tr> -->  
+	  <!-- Monet Style Transfer using PyTorch --> 
+	  <!--
 	  <tr class="py-1">
 	  <td>Monet Style Transfer using PyTorch</td>
 	  <td>Artificial Intelligence | Computer Vision</td>
@@ -141,8 +138,9 @@
       	<img src="https://img.shields.io/badge/GitHub-gray.svg" alt="GitHub Repo - Autonomous Path Pilot"/>
       </a>
     </td>							
-    </tr>                    
-    <!-- DDR Simulation in Pygame -->								
+    </tr> -->                   
+    <!-- DDR Simulation in Pygame -->
+	<!--
     <tr class="py-1">
       <td>DDR Simulation in Pygame</td>
       <td>Python | Simulation</td>
@@ -163,8 +161,7 @@
     </tr>  
   </tbody>
   </table>
-<hr />
-
+<hr /> -->
 
 
 
