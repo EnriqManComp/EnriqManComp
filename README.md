@@ -3,7 +3,7 @@
 **<h2>About me</h2>**
 - 🎓🎓 M.Sc. in Computer Science.
 -  🎓  Telecommunications engineer.
-- 📖👨🏻‍💻 Continuously learning about Data Engineering, Cloud technologies, and Machine Learning. 
+- 📖👨🏻‍💻 Continuously learning about Big Data technologies, Cloud technologies, and Machine Learning. 
   
 <!-- - [Portfolio: https://enriqmancomp.github.io/](https://enriqmancomp.github.io/) -->
 
