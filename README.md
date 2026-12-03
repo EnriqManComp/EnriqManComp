@@ -54,7 +54,6 @@ data architecture, and cloud-native infrastructure.
 ### Analytics and Machine Learning
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
@@ -73,7 +72,7 @@ data architecture, and cloud-native infrastructure.
 | Machine Learning | Reinforcement learning, neural networks, model evaluation |
 
 ---
-
+<!--
 ## Featured Projects
 
 ### Real Estate Data Warehouse
