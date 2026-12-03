@@ -1,3 +1,7 @@
+
+
+
+<!--
 <h1 align="center">Hi 👋, I'm Enrique Companioni</h1>
 
 **<h2>About me</h2>**
@@ -5,10 +9,8 @@
 -  🎓  Telecommunications engineer.
 - 📖👨🏻‍💻 Continuously learning about Big Data technologies, Cloud technologies, and Machine Learning. 
   
-<!-- - [Portfolio: https://enriqmancomp.github.io/](https://enriqmancomp.github.io/) -->
-
-
-
+<!-- - [Portfolio: https://enriqmancomp.github.io/](https://enriqmancomp.github.io/) -->-->
+<!--
 **<h3>Contact with me</h3>**
 
 [![github](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/enrique-companioni/)
@@ -17,7 +19,7 @@
   <img src="https://www.dataapplab.com/wp-content/uploads/2017/06/kaggle-logo-gray-300.png" width="60px" height="20px">
 </a>
 
-<hr />
+<hr /> -->
 <!-- 
 **<h2>Projects</h2>**
 <table>
